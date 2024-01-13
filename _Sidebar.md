@@ -1,4 +1,5 @@
-- [billing](billing.md)
+## API
+
 ## billing 
 
 - [Enumerations](undefined)
