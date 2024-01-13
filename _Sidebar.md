@@ -1,10 +1,10 @@
 ## API
 
-## billing 
 
-- [Enumerations](undefined)
-- [Classes](undefined)
-- [Interfaces](undefined)
+- [Billing]()
+ - [Enumerations](undefined)
+ - [Classes](undefined)
+ - [Interfaces](undefined)
 
 
 - [customer](customer.md)
