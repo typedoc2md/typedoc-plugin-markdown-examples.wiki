@@ -12,7 +12,7 @@ Enum representing different customer types.
 
 #### Source
 
-[customer.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L13)
+[customer.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/customer.ts#L13)
 
 ***
 
@@ -22,7 +22,7 @@ Enum representing different customer types.
 
 #### Source
 
-[customer.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L12)
+[customer.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/customer.ts#L12)
 
 ***
 

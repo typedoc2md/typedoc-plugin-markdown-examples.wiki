@@ -24,7 +24,7 @@ The shuffled array.
 
 ## Source
 
-[utilities.ts:70](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L70)
+[utilities.ts:70](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/utilities.ts#L70)
 
 ***
 

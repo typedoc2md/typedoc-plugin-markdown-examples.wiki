@@ -24,7 +24,7 @@ The formatted currency string.
 
 ## Source
 
-[utilities.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L14)
+[utilities.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/utilities.ts#L14)
 
 ***
 

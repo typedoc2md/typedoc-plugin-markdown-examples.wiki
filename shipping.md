@@ -8,11 +8,15 @@ This module contains types and services related to shipping.
 
 ### Classes
 
-- [ShippingService](../wiki/shipping.Class.ShippingService)
+| Class | Description |
+| :------ | :------ |
+| [ShippingService](../wiki/shipping.Class.ShippingService) | Service for managing shipping records. |
 
 ### Interfaces
 
-- [ShippingRecord](../wiki/shipping.Interface.ShippingRecord)
+| Interface | Description |
+| :------ | :------ |
+| [ShippingRecord](../wiki/shipping.Interface.ShippingRecord) | Interface representing a shipping record. |
 
 ***
 

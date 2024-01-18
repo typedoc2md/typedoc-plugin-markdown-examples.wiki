@@ -8,18 +8,24 @@ This module contains types and services related to product management.
 
 ### Enumerations
 
-- [ProductCategory](../wiki/products.Enumeration.ProductCategory)
+| Enumeration | Description |
+| :------ | :------ |
+| [ProductCategory](../wiki/products.Enumeration.ProductCategory) | Enum representing different product categories. |
 
 ### Classes
 
-- [ProductInventory](../wiki/products.Class.ProductInventory)
-- [ProductReviewService](../wiki/products.Class.ProductReviewService)
+| Class | Description |
+| :------ | :------ |
+| [ProductInventory](../wiki/products.Class.ProductInventory) | Class representing a product inventory. |
+| [ProductReviewService](../wiki/products.Class.ProductReviewService) | Service for managing product reviews. |
 
 ### Interfaces
 
-- [Product](../wiki/products.Interface.Product)
-- [ProductDetails](../wiki/products.Interface.ProductDetails)
-- [ProductReview](../wiki/products.Interface.ProductReview)
+| Interface | Description |
+| :------ | :------ |
+| [Product](../wiki/products.Interface.Product) | Interface representing a product. |
+| [ProductDetails](../wiki/products.Interface.ProductDetails) | Interface representing product details. |
+| [ProductReview](../wiki/products.Interface.ProductReview) | Interface representing a product review. |
 
 ***
 

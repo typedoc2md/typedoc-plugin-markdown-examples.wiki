@@ -8,19 +8,25 @@ This module contains types and services related to customer management.
 
 ### Enumerations
 
-- [CustomerType](../wiki/customer.Enumeration.CustomerType)
+| Enumeration | Description |
+| :------ | :------ |
+| [CustomerType](../wiki/customer.Enumeration.CustomerType) | Enum representing different customer types. |
 
 ### Classes
 
-- [CustomerAccount](../wiki/customer.Class.CustomerAccount)
-- [CustomerService](../wiki/customer.Class.CustomerService)
+| Class | Description |
+| :------ | :------ |
+| [CustomerAccount](../wiki/customer.Class.CustomerAccount) | Class representing a customer account. |
+| [CustomerService](../wiki/customer.Class.CustomerService) | Service for managing customers. |
 
 ### Interfaces
 
-- [Customer](../wiki/customer.Interface.Customer)
-- [CustomerBilling](../wiki/customer.Interface.CustomerBilling)
-- [CustomerContact](../wiki/customer.Interface.CustomerContact)
-- [CustomerOrderHistory](../wiki/customer.Interface.CustomerOrderHistory)
+| Interface | Description |
+| :------ | :------ |
+| [Customer](../wiki/customer.Interface.Customer) | Interface representing a customer. |
+| [CustomerBilling](../wiki/customer.Interface.CustomerBilling) | Interface representing customer billing information. |
+| [CustomerContact](../wiki/customer.Interface.CustomerContact) | Interface representing customer contact information. |
+| [CustomerOrderHistory](../wiki/customer.Interface.CustomerOrderHistory) | Interface representing a customer order history. |
 
 ***
 

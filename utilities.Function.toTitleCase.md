@@ -20,7 +20,7 @@ The input string in title case.
 
 ## Source
 
-[utilities.ts:26](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L26)
+[utilities.ts:26](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/utilities.ts#L26)
 
 ***
 

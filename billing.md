@@ -8,19 +8,25 @@ This module contains types and services related to billing.
 
 ### Enumerations
 
-- [PaymentMethod](../wiki/billing.Enumeration.PaymentMethod)
-- [TransactionStatus](../wiki/billing.Enumeration.TransactionStatus)
+| Enumeration | Description |
+| :------ | :------ |
+| [PaymentMethod](../wiki/billing.Enumeration.PaymentMethod) | Enum representing different types of payment methods. |
+| [TransactionStatus](../wiki/billing.Enumeration.TransactionStatus) | Enum representing different transaction statuses. |
 
 ### Classes
 
-- [BillingHistoryService](../wiki/billing.Class.BillingHistoryService)
-- [BillingReceiptService](../wiki/billing.Class.BillingReceiptService)
-- [BillingService](../wiki/billing.Class.BillingService)
+| Class | Description |
+| :------ | :------ |
+| [BillingHistoryService](../wiki/billing.Class.BillingHistoryService) | Service for managing billing history. |
+| [BillingReceiptService](../wiki/billing.Class.BillingReceiptService) | Service for generating billing receipts. |
+| [BillingService](../wiki/billing.Class.BillingService) | Service for managing billing transactions. |
 
 ### Interfaces
 
-- [BillingReceipt](../wiki/billing.Interface.BillingReceipt)
-- [BillingTransaction](../wiki/billing.Interface.BillingTransaction)
+| Interface | Description |
+| :------ | :------ |
+| [BillingReceipt](../wiki/billing.Interface.BillingReceipt) | Interface representing a billing receipt. |
+| [BillingTransaction](../wiki/billing.Interface.BillingTransaction) | Interface representing a billing transaction. |
 
 ***
 

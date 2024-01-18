@@ -16,7 +16,7 @@ Interface representing a product.
 
 #### Source
 
-[products.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L13)
+[products.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L13)
 
 ***
 
@@ -26,7 +26,7 @@ Interface representing a product.
 
 #### Source
 
-[products.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L14)
+[products.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L14)
 
 ***
 
@@ -36,7 +36,7 @@ Interface representing a product.
 
 #### Source
 
-[products.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L12)
+[products.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L12)
 
 ***
 

@@ -20,7 +20,7 @@ True if the email address is valid, false otherwise.
 
 ## Source
 
-[utilities.ts:60](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L60)
+[utilities.ts:60](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/utilities.ts#L60)
 
 ***
 

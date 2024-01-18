@@ -12,7 +12,7 @@ Interface representing a product review.
 
 #### Source
 
-[products.ts:122](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L122)
+[products.ts:122](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L122)
 
 ***
 
@@ -22,7 +22,7 @@ Interface representing a product review.
 
 #### Source
 
-[products.ts:119](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L119)
+[products.ts:119](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L119)
 
 ***
 
@@ -32,7 +32,7 @@ Interface representing a product review.
 
 #### Source
 
-[products.ts:121](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L121)
+[products.ts:121](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L121)
 
 ***
 
@@ -42,7 +42,7 @@ Interface representing a product review.
 
 #### Source
 
-[products.ts:118](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L118)
+[products.ts:118](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L118)
 
 ***
 
@@ -52,7 +52,7 @@ Interface representing a product review.
 
 #### Source
 
-[products.ts:120](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L120)
+[products.ts:120](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/products.ts#L120)
 
 ***
 

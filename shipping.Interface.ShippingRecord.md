@@ -12,7 +12,7 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L14)
+[shipping.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/shipping.ts#L14)
 
 ***
 
@@ -22,7 +22,7 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L13)
+[shipping.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/shipping.ts#L13)
 
 ***
 
@@ -32,7 +32,7 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L12)
+[shipping.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/shipping.ts#L12)
 
 ***
 
@@ -42,7 +42,7 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:15](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L15)
+[shipping.ts:15](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/shipping.ts#L15)
 
 ***
 

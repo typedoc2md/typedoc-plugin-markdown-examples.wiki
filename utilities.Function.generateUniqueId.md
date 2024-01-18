@@ -14,7 +14,7 @@ A unique identifier.
 
 ## Source
 
-[utilities.ts:36](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L36)
+[utilities.ts:36](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/utilities.ts#L36)
 
 ***
 

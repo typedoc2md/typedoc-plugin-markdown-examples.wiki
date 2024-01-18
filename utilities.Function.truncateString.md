@@ -24,7 +24,7 @@ The truncated string.
 
 ## Source
 
-[utilities.ts:48](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L48)
+[utilities.ts:48](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/utilities.ts#L48)
 
 ***
 

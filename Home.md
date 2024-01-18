@@ -2,11 +2,13 @@
 
 ## Modules
 
-- [billing](../wiki/billing)
-- [customer](../wiki/customer)
-- [products](../wiki/products)
-- [shipping](../wiki/shipping)
-- [utilities](../wiki/utilities)
+| Module | Description |
+| :------ | :------ |
+| [billing](../wiki/billing) | This module contains types and services related to billing. |
+| [customer](../wiki/customer) | This module contains types and services related to customer management. |
+| [products](../wiki/products) | This module contains types and services related to product management. |
+| [shipping](../wiki/shipping) | This module contains types and services related to shipping. |
+| [utilities](../wiki/utilities) | This module contains generic utility functions. |
 
 ***
 

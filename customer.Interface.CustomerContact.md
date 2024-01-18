@@ -12,7 +12,7 @@ Interface representing customer contact information.
 
 #### Source
 
-[customer.ts:31](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L31)
+[customer.ts:31](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/customer.ts#L31)
 
 ***
 
@@ -22,7 +22,7 @@ Interface representing customer contact information.
 
 #### Source
 
-[customer.ts:32](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L32)
+[customer.ts:32](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/customer.ts#L32)
 
 ***
 

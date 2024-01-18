@@ -12,7 +12,7 @@ Interface representing customer billing information.
 
 #### Source
 
-[customer.ts:39](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L39)
+[customer.ts:39](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/customer.ts#L39)
 
 ***
 
@@ -22,7 +22,7 @@ Interface representing customer billing information.
 
 #### Source
 
-[customer.ts:40](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L40)
+[customer.ts:40](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/f82eda7/examples/core/src/customer.ts#L40)
 
 ***
 
