@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [shipping](../wiki/shipping) / ShippingService
+
+# Class: ShippingService
+
 Service for managing shipping records.
 
 ## Constructors
@@ -18,7 +22,7 @@ Service for managing shipping records.
 
 #### Source
 
-[shipping.ts:23](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/shipping.ts#L23)
+[shipping.ts:23](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L23)
 
 ## Methods
 
@@ -36,7 +40,7 @@ An array of all shipping records.
 
 #### Source
 
-[shipping.ts:39](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/shipping.ts#L39)
+[shipping.ts:39](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L39)
 
 ***
 
@@ -60,8 +64,8 @@ The shipped record.
 
 #### Source
 
-[shipping.ts:30](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/shipping.ts#L30)
+[shipping.ts:30](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L30)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

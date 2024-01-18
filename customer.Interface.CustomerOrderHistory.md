@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [customer](../wiki/customer) / CustomerOrderHistory
+
+# Interface: CustomerOrderHistory
+
 Interface representing a customer order history.
 
 ## Properties
@@ -8,7 +12,7 @@ Interface representing a customer order history.
 
 #### Source
 
-[customer.ts:48](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L48)
+[customer.ts:48](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L48)
 
 ***
 
@@ -18,7 +22,7 @@ Interface representing a customer order history.
 
 #### Source
 
-[customer.ts:47](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L47)
+[customer.ts:47](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L47)
 
 ***
 
@@ -28,8 +32,8 @@ Interface representing a customer order history.
 
 #### Source
 
-[customer.ts:49](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L49)
+[customer.ts:49](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L49)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

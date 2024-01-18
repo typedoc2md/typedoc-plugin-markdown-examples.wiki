@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [customer](../wiki/customer) / Customer
+
+# Interface: Customer
+
 Interface representing a customer.
 
 ## Properties
@@ -8,7 +12,7 @@ Interface representing a customer.
 
 #### Source
 
-[customer.ts:23](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L23)
+[customer.ts:23](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L23)
 
 ***
 
@@ -18,7 +22,7 @@ Interface representing a customer.
 
 #### Source
 
-[customer.ts:20](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L20)
+[customer.ts:20](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L20)
 
 ***
 
@@ -28,7 +32,7 @@ Interface representing a customer.
 
 #### Source
 
-[customer.ts:22](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L22)
+[customer.ts:22](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L22)
 
 ***
 
@@ -38,7 +42,7 @@ Interface representing a customer.
 
 #### Source
 
-[customer.ts:21](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L21)
+[customer.ts:21](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L21)
 
 ***
 
@@ -48,8 +52,8 @@ Interface representing a customer.
 
 #### Source
 
-[customer.ts:24](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L24)
+[customer.ts:24](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L24)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

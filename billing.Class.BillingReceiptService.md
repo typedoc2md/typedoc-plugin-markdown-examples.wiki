@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [billing](../wiki/billing) / BillingReceiptService
+
+# Class: BillingReceiptService
+
 Service for generating billing receipts.
 
 ## Constructors
@@ -18,7 +22,7 @@ Service for generating billing receipts.
 
 #### Source
 
-[billing.ts:101](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L101)
+[billing.ts:101](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L101)
 
 ## Methods
 
@@ -42,7 +46,7 @@ The generated billing receipt.
 
 #### Source
 
-[billing.ts:108](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L108)
+[billing.ts:108](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L108)
 
 ***
 
@@ -60,8 +64,8 @@ An array of all billing receipts.
 
 #### Source
 
-[billing.ts:122](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L122)
+[billing.ts:122](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L122)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [products](../wiki/products) / ProductCategory
+
+# Enumeration: ProductCategory
+
 Enum representing different product categories.
 
 ## Enumeration Members
@@ -8,7 +12,7 @@ Enum representing different product categories.
 
 #### Source
 
-[products.ts:23](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L23)
+[products.ts:23](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L23)
 
 ***
 
@@ -18,7 +22,7 @@ Enum representing different product categories.
 
 #### Source
 
-[products.ts:22](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L22)
+[products.ts:22](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L22)
 
 ***
 
@@ -28,7 +32,7 @@ Enum representing different product categories.
 
 #### Source
 
-[products.ts:21](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L21)
+[products.ts:21](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L21)
 
 ***
 
@@ -38,8 +42,8 @@ Enum representing different product categories.
 
 #### Source
 
-[products.ts:24](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L24)
+[products.ts:24](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L24)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

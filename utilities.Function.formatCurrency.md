@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [utilities](../wiki/utilities) / formatCurrency
+
+# Function: formatCurrency()
+
 > **formatCurrency**(`amount`, `currencyCode`): `string`
 
 Function to format a number as currency.
@@ -20,8 +24,8 @@ The formatted currency string.
 
 ## Source
 
-[utilities.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/utilities.ts#L14)
+[utilities.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L14)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

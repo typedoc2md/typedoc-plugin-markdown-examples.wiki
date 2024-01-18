@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [utilities](../wiki/utilities) / shuffleArray
+
+# Function: shuffleArray()
+
 > **shuffleArray**\<`T`\>(`array`): `T`[]
 
 Function to shuffle an array.
@@ -20,8 +24,8 @@ The shuffled array.
 
 ## Source
 
-[utilities.ts:70](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/utilities.ts#L70)
+[utilities.ts:70](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L70)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [customer](../wiki/customer) / CustomerBilling
+
+# Interface: CustomerBilling
+
 Interface representing customer billing information.
 
 ## Properties
@@ -8,7 +12,7 @@ Interface representing customer billing information.
 
 #### Source
 
-[customer.ts:39](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L39)
+[customer.ts:39](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L39)
 
 ***
 
@@ -18,8 +22,8 @@ Interface representing customer billing information.
 
 #### Source
 
-[customer.ts:40](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L40)
+[customer.ts:40](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L40)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

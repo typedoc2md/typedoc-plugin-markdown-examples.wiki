@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [billing](../wiki/billing) / PaymentMethod
+
+# Enumeration: PaymentMethod
+
 Enum representing different types of payment methods.
 
 ## Enumeration Members
@@ -8,7 +12,7 @@ Enum representing different types of payment methods.
 
 #### Source
 
-[billing.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L14)
+[billing.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L14)
 
 ***
 
@@ -18,7 +22,7 @@ Enum representing different types of payment methods.
 
 #### Source
 
-[billing.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L12)
+[billing.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L12)
 
 ***
 
@@ -28,8 +32,8 @@ Enum representing different types of payment methods.
 
 #### Source
 
-[billing.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L13)
+[billing.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L13)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

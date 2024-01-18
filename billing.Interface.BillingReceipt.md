@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [billing](../wiki/billing) / BillingReceipt
+
+# Interface: BillingReceipt
+
 Interface representing a billing receipt.
 
 ## Properties
@@ -8,7 +12,7 @@ Interface representing a billing receipt.
 
 #### Source
 
-[billing.ts:41](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L41)
+[billing.ts:41](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L41)
 
 ***
 
@@ -18,7 +22,7 @@ Interface representing a billing receipt.
 
 #### Source
 
-[billing.ts:43](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L43)
+[billing.ts:43](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L43)
 
 ***
 
@@ -28,8 +32,8 @@ Interface representing a billing receipt.
 
 #### Source
 
-[billing.ts:42](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L42)
+[billing.ts:42](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L42)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

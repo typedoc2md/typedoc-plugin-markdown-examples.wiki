@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [shipping](../wiki/shipping) / ShippingRecord
+
+# Interface: ShippingRecord
+
 Interface representing a shipping record.
 
 ## Properties
@@ -8,7 +12,7 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/shipping.ts#L14)
+[shipping.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L14)
 
 ***
 
@@ -18,7 +22,7 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/shipping.ts#L13)
+[shipping.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L13)
 
 ***
 
@@ -28,7 +32,7 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/shipping.ts#L12)
+[shipping.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L12)
 
 ***
 
@@ -38,8 +42,8 @@ Interface representing a shipping record.
 
 #### Source
 
-[shipping.ts:15](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/shipping.ts#L15)
+[shipping.ts:15](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/shipping.ts#L15)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

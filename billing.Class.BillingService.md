@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [billing](../wiki/billing) / BillingService
+
+# Class: BillingService
+
 Service for managing billing transactions.
 
 ## Constructors
@@ -18,7 +22,7 @@ Service for managing billing transactions.
 
 #### Source
 
-[billing.ts:51](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L51)
+[billing.ts:51](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L51)
 
 ## Methods
 
@@ -36,7 +40,7 @@ An array of all billing transactions.
 
 #### Source
 
-[billing.ts:67](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L67)
+[billing.ts:67](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L67)
 
 ***
 
@@ -60,8 +64,8 @@ The processed billing transaction.
 
 #### Source
 
-[billing.ts:58](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L58)
+[billing.ts:58](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L58)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

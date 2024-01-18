@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [utilities](../wiki/utilities) / truncateString
+
+# Function: truncateString()
+
 > **truncateString**(`input`, `maxLength`): `string`
 
 Function to truncate a string to a specified length.
@@ -20,8 +24,8 @@ The truncated string.
 
 ## Source
 
-[utilities.ts:48](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/utilities.ts#L48)
+[utilities.ts:48](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L48)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [billing](../wiki/billing) / BillingHistoryService
+
+# Class: BillingHistoryService
+
 Service for managing billing history.
 
 ## Constructors
@@ -18,7 +22,7 @@ Service for managing billing history.
 
 #### Source
 
-[billing.ts:77](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L77)
+[billing.ts:77](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L77)
 
 ## Methods
 
@@ -40,7 +44,7 @@ The billing transaction to be added to the history.
 
 #### Source
 
-[billing.ts:83](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L83)
+[billing.ts:83](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L83)
 
 ***
 
@@ -58,8 +62,8 @@ An array of all billing transactions in the history.
 
 #### Source
 
-[billing.ts:91](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/billing.ts#L91)
+[billing.ts:91](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/billing.ts#L91)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

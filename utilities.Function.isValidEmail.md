@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [utilities](../wiki/utilities) / isValidEmail
+
+# Function: isValidEmail()
+
 > **isValidEmail**(`email`): `boolean`
 
 Function to check if a value is a valid email address.
@@ -16,8 +20,8 @@ True if the email address is valid, false otherwise.
 
 ## Source
 
-[utilities.ts:60](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/utilities.ts#L60)
+[utilities.ts:60](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/utilities.ts#L60)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

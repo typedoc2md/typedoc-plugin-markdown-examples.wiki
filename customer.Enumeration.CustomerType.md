@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [customer](../wiki/customer) / CustomerType
+
+# Enumeration: CustomerType
+
 Enum representing different customer types.
 
 ## Enumeration Members
@@ -8,7 +12,7 @@ Enum representing different customer types.
 
 #### Source
 
-[customer.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L13)
+[customer.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L13)
 
 ***
 
@@ -18,8 +22,8 @@ Enum representing different customer types.
 
 #### Source
 
-[customer.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/customer.ts#L12)
+[customer.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/customer.ts#L12)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

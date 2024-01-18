@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [products](../wiki/products) / Product
+
+# Interface: Product
+
 Interface representing a product.
 
 ## Extended by
@@ -12,7 +16,7 @@ Interface representing a product.
 
 #### Source
 
-[products.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L13)
+[products.ts:13](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L13)
 
 ***
 
@@ -22,7 +26,7 @@ Interface representing a product.
 
 #### Source
 
-[products.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L14)
+[products.ts:14](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L14)
 
 ***
 
@@ -32,8 +36,8 @@ Interface representing a product.
 
 #### Source
 
-[products.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L12)
+[products.ts:12](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L12)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).

@@ -1,3 +1,7 @@
+[github-wiki-example](../wiki/Home) / [products](../wiki/products) / ProductReviewService
+
+# Class: ProductReviewService
+
 Service for managing product reviews.
 
 ## Constructors
@@ -18,7 +22,7 @@ Service for managing product reviews.
 
 #### Source
 
-[products.ts:130](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L130)
+[products.ts:130](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L130)
 
 ## Methods
 
@@ -42,7 +46,7 @@ The added product review.
 
 #### Source
 
-[products.ts:137](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L137)
+[products.ts:137](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L137)
 
 ***
 
@@ -66,7 +70,7 @@ The average rating for the specified product.
 
 #### Source
 
-[products.ts:156](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L156)
+[products.ts:156](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L156)
 
 ***
 
@@ -90,8 +94,8 @@ An array of product reviews for the specified product.
 
 #### Source
 
-[products.ts:147](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/302df0c/examples/core/src/products.ts#L147)
+[products.ts:147](https://github.com/tgreyuk/typedoc-plugin-markdown-examples/blob/fc964b0/examples/core/src/products.ts#L147)
 
 ***
 
-Generated using [typedoc-plugin-markdown](https://www.npmjs.com/package/typedoc-plugin-markdown) and [TypeDoc](https://typedoc.org/)
+Generated using [TypeDoc](https://typedoc.org) and [typedoc-plugin-markdown](https://typedoc-plugin-markdown.org).
