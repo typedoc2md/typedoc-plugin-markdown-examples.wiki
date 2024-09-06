@@ -36,7 +36,7 @@ The added product review.
 
 #### Defined in
 
-[products.ts:159](https://github.com/typedoc2md/typedoc-plugin-markdown-examples/blob/main/dummy-api/src/products.ts#L159)
+[products.ts:159](https://github.com/typedoc2md/dummy-typescript-api/blob/main/src/products.ts#L159)
 
 ***
 
@@ -60,7 +60,7 @@ The average rating for the specified product.
 
 #### Defined in
 
-[products.ts:178](https://github.com/typedoc2md/typedoc-plugin-markdown-examples/blob/main/dummy-api/src/products.ts#L178)
+[products.ts:178](https://github.com/typedoc2md/dummy-typescript-api/blob/main/src/products.ts#L178)
 
 ***
 
@@ -84,4 +84,4 @@ An array of product reviews for the specified product.
 
 #### Defined in
 
-[products.ts:169](https://github.com/typedoc2md/typedoc-plugin-markdown-examples/blob/main/dummy-api/src/products.ts#L169)
+[products.ts:169](https://github.com/typedoc2md/dummy-typescript-api/blob/main/src/products.ts#L169)

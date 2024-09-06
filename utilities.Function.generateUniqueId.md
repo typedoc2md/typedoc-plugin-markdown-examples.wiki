@@ -15,4 +15,4 @@ The string transformed to title case.
 
 ## Defined in
 
-[utilities.ts:41](https://github.com/typedoc2md/typedoc-plugin-markdown-examples/blob/main/dummy-api/src/utilities.ts#L41)
+[utilities.ts:41](https://github.com/typedoc2md/dummy-typescript-api/blob/main/src/utilities.ts#L41)
